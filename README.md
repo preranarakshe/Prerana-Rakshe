@@ -1,5 +1,5 @@
 # Prerana-Rakshe
-My personal introduction, technical skills, projects, and professional journey as a final-year BCA student.
+
 👋 Hi, I'm Prerana!
 
 I'm a final-year BCA student with a strong foundation in Python, SQL, and Database Management. I have a keen interest in problem-solving, Machine Learning, and Computer Vision.
@@ -26,8 +26,8 @@ To continuously improve my technical knowledge, gain practical experience, and b
 
 📫 Connect With Me
 
-- GitHub: [Your GitHub Profile]
-- LinkedIn: [Your LinkedIn Profile]
+- GitHub: [https://github.com/preranarakshe/]
+- LinkedIn: [https://www.linkedin.com/in/prerana-rakshe]
 
 ---
 
